@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Apple-inspired System Colors */
+  --background: 0 0% 100%;       /* White */
+  --foreground: 0 0% 10%;        /* Nearly Black */
+  
+  --primary: 211 100% 50%;       /* Apple Blue */
+  --primary-foreground: 0 0% 100%;
+  
+  --secondary: 240 5% 96%;       /* Light Gray background */
+  --secondary-foreground: 0 0% 20%;
+  
+  --muted: 240 5% 96%;
+  --muted-foreground: 240 4% 46%; /* Secondary label color */
+  
+  --accent: 211 100% 50%;
+  --accent-foreground: 0 0% 100%;
+  
+  --destructive: 0 84% 60%;
+  --border: 240 6% 90%;
+  --input: 240 6% 90%;
+  --ring: 211 100% 50%;
+  
+  --radius: 0.75rem;
+}
+
+body {
+  @apply bg-[#f5f5f7] text-foreground antialiased; /* Apple light gray bg */
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  letter-spacing: -0.01em;
+}
+
+/* Custom Utilities */
+.glass-panel {
+  @apply bg-white/80 backdrop-blur-xl border border-white/20 shadow-xl;
+}
+
+.apple-input {
+  @apply w-full px-4 py-3 rounded-lg border border-[#d2d2d7] bg-white text-[17px] 
+  text-[#1d1d1f] placeholder:text-[#86868b] 
+  focus:outline-none focus:border-[#0071e3] focus:ring-4 focus:ring-[#0071e3]/20 
+  transition-all duration-200;
+}
+
+.apple-btn {
+  @apply w-full py-3 rounded-lg font-medium text-[15px]
+  bg-[#0071e3] text-white
+  hover:bg-[#0077ED] active:bg-[#006edb] active:scale-[0.98]
+  disabled:opacity-50 disabled:cursor-not-allowed
+  transition-all duration-200 ease-out;
+}
+
+.facebook-btn {
+  @apply w-full py-3 rounded-lg font-bold text-[15px]
+  bg-[#1877F2] text-white
+  hover:bg-[#166fe5] active:bg-[#1567d5] active:scale-[0.98]
+  shadow-lg shadow-blue-500/20
+  transition-all duration-200 ease-out;
+}
+
+#replit-badge, .replit-badge {
+  display: none !important;
+}
